@@ -8,8 +8,8 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  BACKEND_IMAGE: ${{ github.repository_owner }}/backend-api
-  FRONTEND_IMAGE: ${{ github.repository_owner }}/frontend-app
+  BACKEND_IMAGE: ${{ github.repository_owner_lower }}/backend-api
+  FRONTEND_IMAGE: ${{ github.repository_owner_lower }}/frontend-app
 
 jobs:
   build-and-push:
