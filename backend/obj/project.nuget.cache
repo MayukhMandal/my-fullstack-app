@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "hGDQ0HO6Jfo=",
+  "success": true,
+  "projectFilePath": "/Users/mayukhmandal/my-fullstack-app/backend/BackendApi.csproj",
+  "expectedPackageFiles": [
+    "/Users/mayukhmandal/.nuget/packages/microsoft.aspnetcore.openapi/11.0.0/microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "/Users/mayukhmandal/.nuget/packages/microsoft.openapi/3.11.0/microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
